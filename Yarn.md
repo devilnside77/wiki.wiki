@@ -1,8 +1,6 @@
 Lien de référence :
 
-<<<
-https://medium.com/@empirecoder/Yarn-all-the-things-67a5b9839152
-<<<
+[Yarn all the things](https://medium.com/@empirecoder/Yarn-all-the-things-67a5b9839152)
 
 # Explication
 
@@ -103,9 +101,9 @@ Create an offline backup of your package’s dependencies, as a zipped tarball. 
 
 ## Different 
 
-One main difference between the two clients is that [[Yarn]] uses a Lockfile [[Yarn]].lock (on by default) to track the installed dependencies and [[Npm]] can use a Shrinkwrap [[npm-shrinkwrap.json]] file (off by default) to do the same thing. [[Yarn]] does not support the [[Npm]] Shrinkwrap file. The purpose of these two files is to track and lock down the versions of the installed dependencies. So those other developers, on different machines, are able to reproduce the same development environment.
+One main difference between the two clients is that [[Yarn]] uses a Lockfile [[Yarn.lock]] (on by default) to track the installed dependencies and [[Npm]] can use a Shrinkwrap [[npm-shrinkwrap.json]] file (off by default) to do the same thing. [[Yarn]] does not support the [[Npm]] Shrinkwrap file. The purpose of these two files is to track and lock down the versions of the installed dependencies. So those other developers, on different machines, are able to reproduce the same development environment.
 
-After a dependency change the [[Yarn]].lock file is updated with the exact package version number of each dependency (including sub-dependencies) installed in the [[node_modules]] folder. You should check the [[Yarn]].lock file into the project’s source control. To share with other developers and maintain package version consistency.
+After a dependency change the [[Yarn.lock]] file is updated with the exact package version number of each dependency (including sub-dependencies) installed in the [[node_modules]] folder. You should check the [[Yarn.lock]] file into the project’s source control. To share with other developers and maintain package version consistency.
 
 In contrast to the [[Npm]], [[Yarn]] doesn’t care about either its dependencies’ [[npm-shrinkwrap.json]] or [[Yarn.lock]]. [[Yarn]] only uses the root working directory Lockfile. This may confuse some users. For a deeper explanation on why this was by design, see this post: Lockfiles should be committed on all projects. As the title states, they recommend committing your projects Lockfile into source control. Regardless of the type of project that your package is. Be it a full application (e.g. your-site.com) or a reusable shared library (e.g. Bootstrap).
 
